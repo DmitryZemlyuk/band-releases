@@ -1,12 +1,12 @@
 {
-  "version": "0.7.19",
-  "code": 66,
-  "url": "https://raw.githubusercontent.com/DmitryZemlyuk/band-releases/main/apk/band-0.7.19.apk",
+  "version": "0.7.20",
+  "code": 67,
+  "url": "https://raw.githubusercontent.com/DmitryZemlyuk/band-releases/main/apk/band-0.7.20.apk",
   "size": 299738,
-  "sha256": "7b78ec1a3b2a5bad6b36464a8732d2149afc51d5a45222f3536a2af42f455093",
+  "sha256": "1e7a3bfb5796df18dd5c3f7f44e22805feaaa425740c2049bf2c7f3cf16a08d8",
   "notes": {
-    "uk": "Калібрування сну переглядає лише ночі від першого дня з даними браслета – без зайвої роботи над старою історією Zepp Life.",
-    "ru": "Калибровка сна просматривает только ночи с первого дня с данными браслета – без лишней работы над старой историей Zepp Life.",
-    "en": "Sleep calibration only looks at nights since the first day with band data – no needless work over the old Zepp Life history."
+    "uk": "Виправлення. Мова, вибрана в налаштуваннях Android, більше не скидається. Health Connect отримує всі дні, якщо браслет довго був не поруч. Мета за кроками надсилається на браслет, навіть якщо на ваги ставав хтось інший. Кроки не рахуються двічі в день переведення годинника.",
+    "ru": "Исправления. Язык, выбранный в настройках Android, больше не сбрасывается. Health Connect получает все дни, если браслет долго был не рядом. Цель по шагам уходит на браслет, даже если на весы вставал кто-то другой. Шаги не считаются дважды в день перевода часов.",
+    "en": "Fixes. A language chosen in Android settings is no longer reset. Health Connect gets every day when the band has been away for a while. The steps goal reaches the band even after someone else used the scale. Steps are not counted twice on the day the clocks change."
   }
 }
